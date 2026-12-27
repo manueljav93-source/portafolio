@@ -3,28 +3,40 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Manuel JAV | Portafolio Audiovisual</title>
-  <meta name="description" content="Editor de video, animador 2D y videógrafo.">
+  <title>Manuel JAV | Editor de video · Animador 2D · Videógrafo</title>
+  <meta name="description" content="Manuel JAV, comunicador audiovisual: editor de video, animador 2D y videógrafo.">
+  <meta name="theme-color" content="#0E0E10">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
 
-  <header class="container top">
-    <a class="logo" href="#inicio">MANUEL JAV</a>
-    <nav>
-      <a href="#inicio">Inicio</a>
-      <a href="#trabajos">Trabajos</a>
-      <a href="#sobre-mi">Sobre mí</a>
-      <a href="#contacto">Contacto</a>
-    </nav>
+  <!-- Fondo de imagen (img/fondo.jpg), velo de color y barra de progreso -->
+  <div class="fondo" aria-hidden="true"></div>
+  <div class="velo" aria-hidden="true"></div>
+  <div class="progreso" aria-hidden="true"></div>
+
+  <header class="top-wrap">
+    <div class="container top">
+      <a class="logo" href="#inicio">MANUEL JAV</a>
+      <nav>
+        <a href="#inicio">Inicio</a>
+        <a href="#trabajos">Trabajos</a>
+        <a href="#sobre-mi">Sobre mí</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </div>
   </header>
 
   <main>
     <section id="inicio" class="container hero">
-      <p class="eyebrow">Editor de video · Animador 2D · Videógrafo</p>
+      <p class="eyebrow">
+        <span class="sr-only">Editor de video · Animador 2D · Videógrafo</span>
+        <span id="rol" aria-hidden="true">Editor de video · Animador 2D · Videógrafo</span><span class="cursor" aria-hidden="true"></span>
+      </p>
       <h1>Explorando el lenguaje audiovisual a través de la edición y la narrativa.</h1>
 
       <div class="reel">
@@ -32,17 +44,49 @@
       </div>
     </section>
 
-    <section id="trabajos" class="container">
-      <h2>Trabajos</h2>
-      <div class="grid">
-        <article class="card"><span class="num">01</span><div><h3>Edición de video</h3><p>Montaje, ritmo y color</p></div></article>
-        <article class="card"><span class="num">02</span><div><h3>Animación 2D</h3><p>Cuadro por cuadro</p></div></article>
-        <article class="card"><span class="num">03</span><div><h3>Motion graphics</h3><p>Títulos, logos y gráficos animados</p></div></article>
-        <article class="card"><span class="num">04</span><div><h3>Videografía</h3><p>Cobertura, spots y documental</p></div></article>
+    <!-- Cinta de programas -->
+    <section class="cinta" aria-label="Programas que uso">
+      <div class="cinta-pista">
+        <ul>
+          <li>Premiere Pro</li>
+          <li>After Effects</li>
+          <li>Photoshop</li>
+          <li>DaVinci Resolve</li>
+          <li>Lightroom</li>
+        </ul>
       </div>
     </section>
 
-    <section id="sobre-mi" class="container about">
+    <section id="trabajos" class="container">
+      <h2 class="reveal">Trabajos</h2>
+      <!-- CAMBIA AQUÍ: en cada tarjeta, reemplaza el href por el enlace del video completo de esa categoría.
+           Por ahora todas llevan a tu lista de cortos de YouTube. -->
+      <div class="grid reveal">
+
+        <a class="card" href="https://www.youtube.com/playlist?list=PLTOcMVAzT15w" target="_blank" rel="noopener">
+          <div class="media"><video src="videos/edicion.mp4" poster="img/edicion.jpg" autoplay muted loop playsinline preload="metadata"></video></div>
+          <div class="info"><span class="num">01</span><div><h3>Edición de video</h3><p>Montaje, ritmo y color</p></div></div>
+        </a>
+
+        <a class="card" href="https://www.youtube.com/playlist?list=PLTOcMVAzT15w" target="_blank" rel="noopener">
+          <div class="media"><video src="videos/animacion.mp4" poster="img/animacion.jpg" autoplay muted loop playsinline preload="metadata"></video></div>
+          <div class="info"><span class="num">02</span><div><h3>Animación 2D</h3><p>Cuadro por cuadro</p></div></div>
+        </a>
+
+        <a class="card" href="https://www.youtube.com/playlist?list=PLTOcMVAzT15w" target="_blank" rel="noopener">
+          <div class="media"><video src="videos/motion.mp4" poster="img/motion.jpg" autoplay muted loop playsinline preload="metadata"></video></div>
+          <div class="info"><span class="num">03</span><div><h3>Motion graphics</h3><p>Títulos, logos y gráficos animados</p></div></div>
+        </a>
+
+        <a class="card" href="https://www.youtube.com/playlist?list=PLTOcMVAzT15w" target="_blank" rel="noopener">
+          <div class="media"><video src="videos/videografia.mp4" poster="img/videografia.jpg" autoplay muted loop playsinline preload="metadata"></video></div>
+          <div class="info"><span class="num">04</span><div><h3>Videografía</h3><p>Cobertura, spots y documental</p></div></div>
+        </a>
+
+      </div>
+    </section>
+
+    <section id="sobre-mi" class="container about reveal">
       <div class="foto"><img src="img/perfil_port.jpg" alt="Manuel JAV" loading="lazy"></div>
       <div>
         <h2>Sobre mí</h2>
@@ -51,21 +95,120 @@
     </section>
 
     <section id="contacto" class="container">
-      <h2>Puedes encontrarme en…</h2>
-      <!-- CAMBIA AQUÍ (1 de 4): tu correo visible -->
-      <p class="correo">tu@correo.com</p>
-      <div class="botones">
-        <!-- CAMBIA AQUÍ (2 de 4): tu correo, después de mailto: -->
-        <a class="btn" href="mailto:tu@correo.com">Escríbeme</a>
-        <!-- CAMBIA AQUÍ (3 de 4): tu usuario de Instagram, después de instagram.com/ -->
-        <a class="btn btn-borde" href="https://instagram.com/tu_usuario">Instagram</a>
-        <!-- CAMBIA AQUÍ (4 de 4): el enlace de tu canal de YouTube -->
-        <a class="btn btn-borde" href="https://youtube.com/@tu_canal">YouTube</a>
+      <div class="reveal">
+        <h2>Puedes encontrarme en…</h2>
+        <p class="correo">manueljav93@gmail.com</p>
+        <div class="botones">
+          <a class="btn" href="mailto:manueljav93@gmail.com">Escríbeme</a>
+          <a class="btn btn-borde" href="https://www.instagram.com/jhoelmav" target="_blank" rel="noopener">Instagram</a>
+          <a class="btn btn-borde" href="https://www.youtube.com/playlist?list=PLTOcMVAzT15w" target="_blank" rel="noopener">YouTube</a>
+        </div>
       </div>
     </section>
   </main>
 
   <footer class="container pie">© 2026 Manuel JAV. Todos los derechos reservados.</footer>
+
+  <script>
+  (function () {
+    var reducir = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var movil = window.matchMedia('(max-width: 768px)').matches;
+    var cabecera = document.querySelector('.top-wrap');
+    var progreso = document.querySelector('.progreso');
+    var fondo = document.querySelector('.fondo');
+
+    /* Scroll: encabezado, barra de progreso y parallax leve del fondo */
+    function alHacerScroll() {
+      var y = window.scrollY;
+      var total = document.documentElement.scrollHeight - window.innerHeight;
+      cabecera.classList.toggle('scrolled', y > 20);
+      progreso.style.transform = 'scaleX(' + (total > 0 ? y / total : 0) + ')';
+      if (!reducir && !movil) {
+        var desplazamiento = Math.min(y * 0.06, window.innerHeight * 0.08);
+        fondo.style.transform = 'translate3d(0,' + (-desplazamiento) + 'px,0)';
+      }
+    }
+    var pendiente = false;
+    window.addEventListener('scroll', function () {
+      if (!pendiente) {
+        pendiente = true;
+        requestAnimationFrame(function () { pendiente = false; alHacerScroll(); });
+      }
+    }, { passive: true });
+    alHacerScroll();
+
+    /* Roles con efecto máquina de escribir, en bucle */
+    var rol = document.getElementById('rol');
+    if (rol && !reducir) {
+      var roles = ['Editor de video', 'Animador 2D', 'Videógrafo'];
+      var r = 0, c = 0, borrando = false;
+      (function escribir() {
+        var actual = roles[r];
+        rol.textContent = actual.slice(0, c);
+        var espera = 90;
+        if (!borrando && c < actual.length) { c++; }
+        else if (!borrando) { borrando = true; espera = 1400; }
+        else if (c > 0) { c--; espera = 45; }
+        else { borrando = false; r = (r + 1) % roles.length; espera = 350; }
+        setTimeout(escribir, espera);
+      })();
+    }
+
+    /* Cinta de programas: se duplica para que el bucle sea continuo */
+    var pista = document.querySelector('.cinta-pista');
+    if (pista && !reducir) {
+      var lista = pista.querySelector('ul');
+      for (var k = 0; k < 3; k++) {
+        var copia = lista.cloneNode(true);
+        copia.setAttribute('aria-hidden', 'true');
+        pista.appendChild(copia);
+      }
+      pista.classList.add('activa');
+    }
+
+    /* Aparición suave al hacer scroll */
+    var revelar = document.querySelectorAll('.reveal');
+    if ('IntersectionObserver' in window && !reducir) {
+      var obs = new IntersectionObserver(function (entradas) {
+        entradas.forEach(function (e) {
+          if (e.isIntersecting) { e.target.classList.add('visible'); obs.unobserve(e.target); }
+        });
+      }, { threshold: 0.15 });
+      revelar.forEach(function (el) { obs.observe(el); });
+    } else {
+      revelar.forEach(function (el) { el.classList.add('visible'); });
+    }
+
+    /* Luz naranja que sigue el cursor en las tarjetas */
+    document.querySelectorAll('.card').forEach(function (card) {
+      card.addEventListener('pointermove', function (e) {
+        var b = card.getBoundingClientRect();
+        card.style.setProperty('--mx', (e.clientX - b.left) + 'px');
+        card.style.setProperty('--my', (e.clientY - b.top) + 'px');
+      });
+    });
+
+    /* Clips: se reproducen solo cuando están a la vista; si falta el archivo, se muestra "Próximamente" */
+    var videos = document.querySelectorAll('.media video');
+    function sinVideo(v) { v.closest('.media').classList.add('sin-video'); }
+    videos.forEach(function (v) {
+      v.addEventListener('error', function () { sinVideo(v); });
+      if (reducir) { v.removeAttribute('autoplay'); v.pause(); }
+    });
+    window.addEventListener('load', function () {
+      videos.forEach(function (v) { if (v.error || v.networkState === 3) sinVideo(v); });
+    });
+    if ('IntersectionObserver' in window && !reducir) {
+      var vis = new IntersectionObserver(function (entradas) {
+        entradas.forEach(function (e) {
+          if (e.isIntersecting) { var p = e.target.play(); if (p && p.catch) p.catch(function () {}); }
+          else { e.target.pause(); }
+        });
+      }, { threshold: 0.25 });
+      videos.forEach(function (v) { vis.observe(v); });
+    }
+  })();
+  </script>
 
 </body>
 </html>
