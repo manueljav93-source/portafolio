@@ -85,8 +85,8 @@ nav { display: flex; flex-wrap: wrap; gap: 1.5rem; font-size: .95rem; }
 /* Trabajos */
 #trabajos { padding-top: 4rem; }
 .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.25rem; }
-.card { position: relative; display: flex; flex-direction: column; color: var(--texto); background: var(--superficie); border: 1px solid var(--borde); border-radius: 12px; overflow: hidden; transition: transform .2s, border-color .2s; }
-.card:hover { color: var(--texto); transform: translateY(-4px); border-color: var(--acento); }
+.card { position: relative; display: flex; flex-direction: column; color: var(--texto); background: var(--superficie); border: 1px solid var(--borde); border-radius: 12px; overflow: hidden; transition: border-color .2s; }
+.card:hover { border-color: var(--acento); }
 /* Luz naranja que sigue el cursor */
 .card::before { content: ""; position: absolute; inset: 0; z-index: 2; pointer-events: none; opacity: 0; transition: opacity .3s; background: radial-gradient(300px circle at var(--mx, 50%) var(--my, 50%), rgba(255, 90, 54, .18), transparent 60%); }
 .card:hover::before { opacity: 1; }
