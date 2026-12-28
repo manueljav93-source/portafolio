@@ -3,13 +3,13 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Manuel JAV | Editor de video · Animador 2D · Videógrafo</title>
-  <meta name="description" content="Manuel JAV, comunicador audiovisual: editor de video, animador 2D y videógrafo.">
+  <title>JHOELMAV | Editor de video · Animador 2D · Videógrafo</title>
+  <meta name="description" content="JHOELMAV, comunicador audiovisual: editor de video, animador 2D y videógrafo.">
   <meta name="theme-color" content="#0E0E10">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=2">
+  <link rel="stylesheet" href="style.css?v=4">
   <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
@@ -21,10 +21,11 @@
 
   <header class="top-wrap">
     <div class="container top">
-      <a class="logo" href="#inicio">MANUEL JAV</a>
+      <a class="logo" href="#inicio">JHOELMAV</a>
       <nav>
         <a href="#inicio">Inicio</a>
-        <a href="#trabajos">Trabajos</a>
+        <a href="#portafolio">Portafolio</a>
+        <a href="#reel">Reel</a>
         <a href="#sobre-mi">Sobre mí</a>
         <a href="#contacto">Contacto</a>
       </nav>
@@ -32,16 +33,13 @@
   </header>
 
   <main>
+    <!-- 1. Inicio: texto de apertura -->
     <section id="inicio" class="container hero">
       <p class="eyebrow">
         <span class="sr-only">Editor de video · Animador 2D · Videógrafo</span>
         <span id="rol" aria-hidden="true">Editor de video · Animador 2D · Videógrafo</span><span class="cursor" aria-hidden="true"></span>
       </p>
       <h1>Explorando el lenguaje audiovisual a través de la edición y la narrativa.</h1>
-
-      <div class="reel">
-        <iframe src="https://www.youtube.com/embed/yL4fWkOiuG0" title="Reel de Manuel JAV" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-      </div>
     </section>
 
     <!-- Cinta de programas -->
@@ -57,41 +55,52 @@
       </div>
     </section>
 
-    <section id="trabajos" class="container">
-      <h2 class="reveal">Trabajos</h2>
+    <!-- 2. Portafolio: clips en bucle -->
+    <section id="portafolio" class="container">
+      <h2 class="reveal">Portafolio</h2>
       <div class="grid reveal">
 
         <article class="card">
-          <div class="media"><video src="videos/edicion.mp4" poster="img/edicion.jpg" autoplay muted loop playsinline preload="metadata"></video></div>
+          <div class="media"><video src="videos/edicion.mp4" autoplay muted loop playsinline preload="metadata"></video></div>
           <div class="info"><span class="num">01</span><div><h3>Edición de video</h3><p>Montaje, ritmo y color</p></div></div>
         </article>
 
         <article class="card">
-          <div class="media"><video src="videos/animacion.mp4" poster="img/animacion.jpg" autoplay muted loop playsinline preload="metadata"></video></div>
+          <div class="media"><video src="videos/animacion.mp4" autoplay muted loop playsinline preload="metadata"></video></div>
           <div class="info"><span class="num">02</span><div><h3>Animación 2D</h3><p>Cuadro por cuadro</p></div></div>
         </article>
 
         <article class="card">
-          <div class="media"><video src="videos/motion.mp4" poster="img/motion.jpg" autoplay muted loop playsinline preload="metadata"></video></div>
-          <div class="info"><span class="num">03</span><div><h3>Motion graphics</h3><p>Títulos, logos y gráficos animados</p></div></div>
+          <div class="media"><video src="videos/motion.mp4" autoplay muted loop playsinline preload="metadata"></video></div>
+          <div class="info"><span class="num">03</span><div><h3>Composición y VFX</h3><p>Efectos visuales e integración de elementos</p></div></div>
         </article>
 
         <article class="card">
-          <div class="media"><video src="videos/videografia.mp4" poster="img/videografia.jpg" autoplay muted loop playsinline preload="metadata"></video></div>
+          <div class="media"><video src="videos/videografia.mp4" autoplay muted loop playsinline preload="metadata"></video></div>
           <div class="info"><span class="num">04</span><div><h3>Videografía</h3><p>Cobertura, spots y documental</p></div></div>
         </article>
 
       </div>
     </section>
 
+    <!-- 3. Reel de YouTube -->
+    <section id="reel" class="container">
+      <h2 class="reveal">Reel</h2>
+      <div class="reel reveal">
+        <iframe src="https://www.youtube.com/embed/yL4fWkOiuG0" title="Reel de JHOELMAV" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      </div>
+    </section>
+
+    <!-- 4. Sobre mí -->
     <section id="sobre-mi" class="container about reveal">
-      <div class="foto"><img src="img/perfil_port.jpg" alt="Manuel JAV" loading="lazy"></div>
+      <div class="foto"><img src="img/perfil_port.jpg" alt="JHOELMAV" loading="lazy"></div>
       <div>
         <h2>Sobre mí</h2>
         <p>Comunicador audiovisual con experiencia en edición de video y animación digital 2D. Cuento con conocimientos en distintas etapas de la producción audiovisual y capacidad para desarrollar propuestas visuales desde la planificación hasta su ejecución.</p>
       </div>
     </section>
 
+    <!-- 5. Contacto -->
     <section id="contacto" class="container">
       <div class="reveal">
         <h2>Puedes encontrarme en…</h2>
@@ -105,7 +114,7 @@
     </section>
   </main>
 
-  <footer class="container pie">© 2026 Manuel JAV. Todos los derechos reservados.</footer>
+  <footer class="container pie">© 2026 JHOELMAV. Todos los derechos reservados.</footer>
 
   <script>
   (function () {
